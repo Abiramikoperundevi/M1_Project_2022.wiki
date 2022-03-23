@@ -1,1 +1,1 @@
-https://github.com/stepin654321/MiniProject_Template.wiki.git
+Welcome to the Programming in C wiki!
