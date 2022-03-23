@@ -21,5 +21,8 @@
        
    *  [Article](https://aticleworld.com/use-of-function-pointer-in-c/)
    *  [Video](https://www.youtube.com/watch?v=o854340s2zc)
+* Application of function pointers
 
+   *  [Article](https://aticleworld.com/c-function-pointer/)
+   *  [Video](https://www.youtube.com/watch?v=wQ-gWwKKeP4)
 
